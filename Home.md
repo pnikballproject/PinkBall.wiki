@@ -1,5 +1,7 @@
 Welcome to the PinkBall wiki!
 
-![slime](https://user-images.githubusercontent.com/47385527/52489124-c8b04f80-2c04-11e9-8ac4-a87244265458.png)
+ちょっと触った感じ、
+画像関係や各種機能的にドロップボックスのペーパーの方が小規模開発には向いてる感じありますね。
 
-![pinkball_flow](https://user-images.githubusercontent.com/47385527/52489307-45432e00-2c05-11e9-9b22-b0c4d37974b3.png)
+ですが今回はこっちも経験してみることが肝心なので、情報や参考資料なんかはこっちで管理してみましょう。
+
