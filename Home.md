@@ -5,4 +5,4 @@ Welcome to the PinkBall wiki!
 
 ですが今回はこっちも経験してみることが肝心なので、情報や参考資料なんかはこっちで管理してみましょう。
 
-* https://github.com/pnikballproject/PinkBall/wiki/FlowChart
+* <Link>https://github.com/pnikballproject/PinkBall/wiki/FlowChart</Link>
