@@ -11,4 +11,4 @@ Welcome to the PinkBall wiki!
 
 * <a href="https://github.com/pnikballproject/PinkBall/wiki/Class-&-Method-Name"> Class & Method Name </a>
 
-* <a href="https://https://github.com/pnikballproject/PinkBall/wiki/ScreenSize%E7%AD%89"> Screen Size </a>
+* <a href="https://github.com/pnikballproject/PinkBall/wiki/ScreenSize"> Screen Size </a>
