@@ -8,3 +8,5 @@ Welcome to the PinkBall wiki!
 # メニュー
 
 * <a href="https://github.com/pnikballproject/PinkBall/wiki/FlowChart">Flow Chart</a>
+
+* <a href="https://github.com/pnikballproject/PinkBall/wiki/Class-&-Method-Name"> Class & Method Name </a>
