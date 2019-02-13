@@ -1,6 +1,6 @@
 # Stageの仕様について<br>
 
-ステージのサイズは　→<a href=""></a><br>
+ステージのサイズは　→<a href="https://github.com/pnikballproject/PinkBall/wiki/ScreenSize"></a><br>
 <br>
 ステージはX Y　方向の平面を基盤にしてz軸方向への傾きはなし<br>
 （斜めではなく垂直に配置する）<br>
