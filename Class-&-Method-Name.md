@@ -20,7 +20,7 @@
 <br>
 <h6>◆基本的な機能</h6><br>
 <br>
-<h6>◆押さえておく点<h6><br>
+<h6>◆押さえておく点</h6><br>
 <br>
 # 【GimicBase】<br>
 <br>
@@ -135,3 +135,11 @@
 　・インスペクターでcanvas内のimageを指定して下さい。<br>
 <hr>
 <hr>
+<h3>【Acceleration】</h3><br>
+<h6>◆説明</h6><br>
+　・衝突判定(OnTriggerEnter)で加速する衝突物を加速させるクラスです。<br>
+<h6>◆基本的な機能</h6><br>
+　・インスペクタで指定したＶｅｃｔｏｒ３にAddForceしています。<br>
+<h6>◆押さえておく点</h6><br>
+　・インスペクタで方向を指示して下さい。<br>
+　・ForceModeはImpulseです。指定あれば変更します。<br>
