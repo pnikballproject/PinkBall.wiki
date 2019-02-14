@@ -27,7 +27,7 @@
 
 <hr>
 <hr>
-* # 【GimicBase】<br>
+# 【GimicBase】<br>
 <br>
 ◆ギミックにアタッチするスクリプトを作る際に基底クラスとして継承して使ってください。<br>
 
@@ -108,7 +108,7 @@
 <br>
 <hr>
 <hr>
-* # 【PlayerStatus】<br>
+# 【PlayerStatus】<br>
 <br>
 　◆説明<br>
 　　・ゲーム中に保持する情報を纏めています。<br>
@@ -126,7 +126,7 @@
 <br>
 <hr>
 <hr>
-* # 【ScorePanel】<br>
+# 【ScorePanel】<br>
 <br>
 　◆説明<br>
 　　・UIのスコアを表示させるクラスです。<br>
@@ -143,7 +143,7 @@
 <br>
 <hr>
 <hr>
-* # 【LifePanel】<br>
+# 【LifePanel】<br>
 <br>
 　◆説明<br>
 　　・UIのLifeを表示させるクラスです。<br>
