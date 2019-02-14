@@ -13,15 +13,15 @@
 　　 
 
 || - 簡単編集テンプレート - ||<br>
+<hr>
+<hr>
 <h3>【class_name】</h3><br>
-　<h6>◆説明</h6><br>
+<h6>◆説明</h6><br>
 <br>
-　<h6>◆基本的な機能</h6><br>
+<h6>◆基本的な機能</h6><br>
 <br>
-　<h6>◆押さえておく点<h6><br>
+<h6>◆押さえておく点<h6><br>
 <br>
-<hr>
-<hr>
 # 【GimicBase】<br>
 <br>
 ◆ギミックにアタッチするスクリプトを作る際に基底クラスとして継承して使ってください。<br>
@@ -103,56 +103,43 @@
 <br>
 <hr>
 <hr>
-# 【PlayerStatus】<br>
-<br>
-　◆説明<br>
+<h3>【PlayerStatus】</h3><br>
+<h6>◆説明</h6><br>
 　　・ゲーム中に保持する情報を纏めています。<br>
 <br>
-<br>
-　◆基本的な機能<br>
+<h6>◆基本的な機能</h6><br>
 　　・プロパティのgetsetを使えます。<br>
 　　・残機数の初期値上限より、残機増加の指示を受けても値を超えないよう処理しています。<br>
 <br>
-<br>
-　◆押さえておく点<br>
+<h6>◆押さえておく点<h6><br>
 　　・プロパティのdefaultBallPointですが、setを使って初期化して下さい。<br>
 　　・ゲームオーバーの情報は持っていません。<br>
-<br>
-<br>
 <hr>
 <hr>
-# 【ScorePanel】<br>
+<h3>【ScorePanel】</h3><br>
 <br>
-　◆説明<br>
+<h6>◆説明</h6><br>
 　　・UIのスコアを表示させるクラスです。<br>
 <br>
-<br>
-　◆基本的な機能<br>
+<h6>◆基本的な機能</h6><br>
 　　・void ShowScore(int score)は引数にint型を指定しています。<br>
 　　　渡された数値を表示させるメソッドです。<br>
 <br>
-<br>
-　◆押さえておく点<br>
+<h6>◆押さえておく点<h6><br>
 　　・メソッドは一つしかありません。<br>
-<br>
-<br>
 <hr>
 <hr>
-# 【LifePanel】<br>
+<h3>【LifePanel】</h3><br>
 <br>
-　◆説明<br>
+<h6>◆説明</h6><br>
 　　・UIのLifeを表示させるクラスです。<br>
 <br>
-<br>
-　◆基本的な機能<br>
+<h6>◆基本的な機能</h6><br>
 　　・void UpdateBallPoint(int life)は引数にint型を指定しています。<br>
 　　　現在の残機を表示させるメソッドです。<br>
 <br>
-<br>
-　◆押さえておく点<br>
+<h6>◆押さえておく点<h6><br>
 　　・メソッドは一つしかありません。<br>
 　　・インスペクターでcanvas内のimageを指定して下さい。<br>
-<br>
-<br>
 <hr>
 <hr>
