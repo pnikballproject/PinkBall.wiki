@@ -132,7 +132,8 @@
 <br>
 <br>
 　◆基本的な機能<br>
-　　・void ShowScore(int score)は引数にint型を指定しています。渡された数値を表示させるメソッドです。<br>
+　　・void ShowScore(int score)は引数にint型を指定しています。<br>
+　　　渡された数値を表示させるメソッドです。<br>
 <br>
 <br>
 　◆押さえておく点<br>
@@ -149,7 +150,7 @@
 <br>
 　◆基本的な機能<br>
 　　・void UpdateBallPoint(int life)は引数にint型を指定しています。<br>
-　　　　現在の残機を表示させるメソッドです。<br>
+　　　現在の残機を表示させるメソッドです。<br>
 <br>
 <br>
 　◆押さえておく点<br>
