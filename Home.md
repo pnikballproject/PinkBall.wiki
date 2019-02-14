@@ -15,5 +15,5 @@ Welcome to the PinkBall wiki!
 
 * <a href="https://github.com/pnikballproject/PinkBall/wiki/Stage"> Stage </a>
 
-* <a href="https://github.com/pnikballproject/PinkBall/wiki/Pro-Builder"> Stage </a>
+* <a href="https://github.com/pnikballproject/PinkBall/wiki/Pro-Builder"> Pro Builder </a>
 
