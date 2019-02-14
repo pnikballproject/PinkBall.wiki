@@ -139,7 +139,7 @@
 <hr>
 <h3>【Acceleration】</h3><br>
 <h6>◆説明</h6><br>
-　・衝突判定(OnTriggerEnter)で加速する衝突物を加速させるクラスです。<br>
+　・衝突判定(OnTriggerEnter)で衝突した物体を指定方向に加速させるクラスです。<br>
 <h6>◆基本的な機能</h6><br>
 　・インスペクタで指定したVector3にAddForceしています。<br>
 <h6>◆押さえておく点</h6><br>
