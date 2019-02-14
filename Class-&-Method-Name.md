@@ -14,17 +14,12 @@
 
 || - 簡単編集テンプレート - ||<br>
 <h3>【class_name】</h3><br>
-<br>
 　<h6>◆説明</h6><br>
-<br>
 <br>
 　<h6>◆基本的な機能</h6><br>
 <br>
-<br>
 　<h6>◆押さえておく点<h6><br>
 <br>
-<br>
-
 <hr>
 <hr>
 # 【GimicBase】<br>
